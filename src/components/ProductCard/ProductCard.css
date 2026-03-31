@@ -1,20 +1,27 @@
-.main-div{
-     margin: 50px;
-}
-
-.card{
-    /* border: 1px solid; */
-    /* padding: 5px; */
-    height: 500px;
-
-    img{
-    object-fit: cover;
-    height: 50%;
-}
-   
-}
+#product-card {
+    height: 400px;
+    width: 300px;
+    overflow: hidden;
+    padding: 0;
+    
 
 
-.card-title {
-        height: 20px;    
+
+    img {
+        object-position: center;
+        object-fit: fill;
+        height: 50%;
+        border-radius: 5px;
+        /* border: 1px solid; */
     }
+
+
+
+}
+
+.buttons {
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: space-around;
+
+}

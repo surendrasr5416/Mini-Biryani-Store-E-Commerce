@@ -8,21 +8,21 @@ caption : "yahohoho!!!"
 },
 {
 
-id : 1,
+id : 2,
 img_src : '/images/carousel/img222.jpg',
 title : 'buhahahaha',
 caption : "yahohoho!!!"
 },
 {
 
-id : 1,
+id : 3,
 img_src : '/images/carousel/img333.jpg',
 title : 'buhahahaha',
 caption : "yahohoho!!!"
 },
 {
 
-id : 1,
+id : 4,
 img_src : '/images/carousel/img444.jpg',
 title : 'buhahahaha',
 caption : "yahohoho!!!"

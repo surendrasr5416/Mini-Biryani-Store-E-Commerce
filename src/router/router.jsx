@@ -1,9 +1,12 @@
 import App from "../App";
 import {createBrowserRouter} from 'react-router-dom';
 import HomePage from "../pages/HomePage/HomePage";
-import About from "../pages/About/About";
+import AboutPage from "../pages/AboutPage/AboutPagee";
 import Contact from "../pages/Contact/Contact";
-import ProductDetail from "../pages/productDetail/ProductDetail";
+import ProductPage from "../pages/ProductPage/ProductPage";
+import LoginPage from "../pages/LoginPage/LoginPage";
+
+
 
 const my_router = createBrowserRouter(
     [
@@ -16,7 +19,7 @@ const my_router = createBrowserRouter(
             },
             {
                 path:'/About',
-                element: <About/>
+                element: <AboutPage/>
             },
             {
                 path:'/Contact',
@@ -24,7 +27,11 @@ const my_router = createBrowserRouter(
             },
             {
                 path:'/Product',
-                element:<ProductDetail/>
+                element:<ProductPage/>
+            },
+            {
+                path:'/Login',
+                element:<LoginPage/>
             }
         ]
     }

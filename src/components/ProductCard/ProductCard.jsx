@@ -1,23 +1,27 @@
-// import { Link,useParams } from "react-router-dom";
-import './ProductCard.css'
+import './ProductCard.css';
+
 const ProductCard = ({ product }) => {
-  return(
-    <>
-    <div className="row row-cols-1 row-cols-md-3 g-4 main-div" >
-  <div className="col">
-    <div className="card">
-      <img src={product.img_src} className="card-img-top" alt="..."/>
-      <div className="card-body">
-        <h5 className="card-title">Card title</h5>
-        <p className="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
-      </div>
+
+    return (
+        <>
+        <div id='product-card' className="card col-12 col-sm-6 col-md-4 col-lg-3  shadow-lg mb-5 p-2 bg-body-primary" >
+           
+  <img src={product.thumbnail} class="card-img-top product-img" alt="..."/>
+            
+
+  <div class="card-body">
+    <h5 class="card-title">{product.product_title}</h5>
+    <p class="card-text"> {product.product_description}</p>
+    <p class="card-text"> {product.product_price}</p>
+    <div className='buttons'>
+    <a href="#" class="btn btn-warning">Add to Bag</a>
+    <a href="#" class="btn btn-success">Order Now</a>
     </div>
   </div>
-  </div>
-    </>
-  )
+</div>
 
-X
+        </>
+    )
 }
 
 export default ProductCard;
